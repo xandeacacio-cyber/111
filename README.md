@@ -32,6 +32,6 @@ python -m unittest discover -s tests -v
 
 ## 协作流程
 
-建议使用 `main` 作为稳定分支，功能开发使用 `feature/analysis` 等分支。提交前运行测试；通过 Pull Request 合并，并由另一名成员进行 Code Review。当前交付物的本地 Git 记录仅用于演示分支、提交和合并，未冒充多人协作。
+建议使用 `main` 作为稳定分支，功能开发使用 `feature/analysis` 等分支。提交前运行测试；通过 Pull Request 合并，并由另一名成员进行 Code Review。当前已在 GitHub 创建 [Pull Request #1](https://github.com/xandeacacio-cyber/111/pull/1)，尚未合并，也没有其他成员的 Code Review。本地 Git 记录仅用于演示分支、提交和冲突解决，未冒充多人协作。远端历史与本地历史的区别见 `docs/COLLABORATION.md`。
 
 配套报告见 `docs/项目报告.pdf`。

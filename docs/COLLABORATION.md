@@ -1,6 +1,6 @@
 # Git 协作记录
 
-## 已实际完成的本地操作
+## 本地 Git 操作
 
 1. 在 `main` 初始化项目，提交 README、依赖和模拟数据。
 2. 创建 `feature/analysis` 分支，提交数据清洗、统计、SVG 图表和测试。
@@ -10,15 +10,11 @@
 
 本地提交身份为 **Codex (实验演示)**。这些记录只证明单机 Git 流程，不代表有其他同学参与。
 
-## GitHub 状态
+## GitHub 操作
 
-项目尚未推送到 GitHub，未创建 Pull Request，也没有来自其他成员的 Code Review。当前连接可读取 GitHub 账户，但网页创建仓库需要用户在浏览器登录。请勿把本地合并记录当作真实团队审核。
+- 仓库：[xandeacacio-cyber/111](https://github.com/xandeacacio-cyber/111)，由用户在 Chrome 中创建，公开可见。
+- 已上传项目文件至 `feature/analysis`，并创建 [Pull Request #1](https://github.com/xandeacacio-cyber/111/pull/1) 指向 `main`。
+- 本地 `git push` 因连接中断未成功；远端文件通过已连接的 GitHub 接口上传。因此远端提交 SHA 与本地 Git 历史不同。本地完整历史保存在项目 `.git` 目录及交付压缩包中。
+- PR 当前尚未合并，也没有来自其他成员的 Code Review。不得将本地冲突解决或自建 PR 说成真实多人审核。
 
-登录 GitHub 并创建私有仓库后，可在项目目录运行：
-
-```text
-git remote add origin <仓库 HTTPS 地址>
-git push -u origin main
-```
-
-团队协作时，新任务应从 `main` 创建新分支，推送后通过 Pull Request 请求另一名成员审查，通过后再合并。
+如需完成团队协作环节，应邀请另一名成员审查 PR，按审查意见修改并合并。
