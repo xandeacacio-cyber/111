@@ -1,0 +1,21 @@
+{
+  "data_note": "Simulated teaching data; not real monitoring or an official quality classification",
+  "alert_threshold_ug_m3": 35.0,
+  "audit": {
+    "raw_rows": 22,
+    "invalid_date_or_station_rows": 0,
+    "duplicate_station_dates": 1,
+    "negative_pm25_values": 1,
+    "out_of_range_humidity_values": 1,
+    "missing_pm25_values_filled": 2,
+    "missing_temperature_values": 1,
+    "missing_humidity_values": 1,
+    "unresolved_rows_removed": 0,
+    "clean_rows": 21
+  },
+  "station_count": 3,
+  "date_count": 7,
+  "alert_observations": 5,
+  "peak_daily_mean_date": "2026-01-05",
+  "peak_daily_mean_pm25": 35.33
+}
