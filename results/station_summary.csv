@@ -1,0 +1,4 @@
+﻿station,observation_count,mean_pm25,max_pm25,alert_count
+Central,7,35.57,42.0,3
+North,7,29.64,40.0,2
+South,7,21.07,26.0,0
